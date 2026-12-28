@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "HungPage car apps",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000DA",
+      "name": "Android Auto+",
+      "version": "3.4.4-tw27",
+      "versionCode": 73,
+      "summary": "Android Auto+ 3.4.4 (aaayd) in Traditional Chinese, modified. Unofficial.",
+      "author": "aaayd, changed by HungPage",
+      "url": "packages/0x000000DA-3.4.4-tw27.vbf",
+      "size": 2308151,
+      "sha256": "8070e4a5166188f531de86bcb8a43841c138b739b168fd572d2f50600f6ecda9",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
