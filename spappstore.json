@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.4.4-tw55",
-      "versionCode": 101,
+      "version": "3.4.4-tw56",
+      "versionCode": 102,
       "summary": "Android Auto+ 3.4.4 (aaayd) in Traditional Chinese, modified. Unofficial.",
       "author": "aaayd, changed by HungPage",
-      "url": "packages/0x000000DA-3.4.4-tw55.vbf",
-      "size": 2646760,
-      "sha256": "2f561ce19e58685deef69a984f4d683927b445986eb4b29578f5c42cdcd2a401",
+      "url": "packages/0x000000DA-3.4.4-tw56.vbf",
+      "size": 2645846,
+      "sha256": "1060977dbd76720b40f2086723fc97e25114b5c644feaaf58adbac0215e21adf",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.4.4-tw55",
+          "versionCode": 101,
+          "url": "packages/0x000000DA-3.4.4-tw55.vbf",
+          "size": 2646760,
+          "sha256": "2f561ce19e58685deef69a984f4d683927b445986eb4b29578f5c42cdcd2a401",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.4.4-tw54",
           "versionCode": 100,
@@ -123,16 +133,6 @@
           "url": "packages/0x000000DA-3.4.4-tw41.vbf",
           "size": 2635780,
           "sha256": "1d3e11904863ab2df219fc551a08183ee41c0cf87cd73fd09f23b0ce115d6cdb",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.4.4-tw40",
-          "versionCode": 86,
-          "url": "packages/0x000000DA-3.4.4-tw40.vbf",
-          "size": 2629865,
-          "sha256": "dc8d6b7bf59f241414fbca0d38cd7d9bf96a4fda42e7a9378e82ba413c9180d6",
           "ihu": [
             "3.2"
           ]
