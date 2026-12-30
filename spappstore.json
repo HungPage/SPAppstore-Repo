@@ -5,10 +5,10 @@
   "apps": [
     {
       "id": "0x000000DA",
-      "name": "Android Auto+",
+      "name": "AndroidAutoPlus_TW",
       "version": "1.0.0",
       "versionCode": 120,
-      "summary": "Android Auto+ 3.4.4 (aaayd) in Traditional Chinese, modified. Unofficial.",
+      "summary": "Traditional Chinese version for IHU 3.2, modified from Android Auto+ by aaayd. Unofficial.",
       "author": "aaayd, changed by HungPage",
       "url": "packages/0x000000DA-1.0.0.vbf",
       "size": 5920161,
