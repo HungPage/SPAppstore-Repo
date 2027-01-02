@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "AndroidAutoPlus_TW",
-      "version": "1.0.0",
-      "versionCode": 120,
-      "summary": "Traditional Chinese version for IHU 3.2, modified from Android Auto+ by aaayd. Unofficial.",
+      "version": "1.2.6",
+      "versionCode": 155,
+      "summary": "Android Auto and, as a trial, CarPlay, in Traditional Chinese, for IHU 3.2. Modified from Android Auto+ by aaayd and SensusCarPlay by klusekP. Unofficial.",
       "author": "aaayd, changed by HungPage",
-      "url": "packages/0x000000DA-1.0.0.vbf",
-      "size": 5920161,
-      "sha256": "164099836e6d695b333d7e9f40f8ecc1ffbb89f42c847318e3070c9abb57c374",
+      "url": "packages/0x000000DA-1.2.6.vbf",
+      "size": 8059915,
+      "sha256": "8d237ac82d8643475367ba7b112c828d1dd4b80cc6c61d48f2db05292c8b9171",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "1.0.0",
+          "versionCode": 120,
+          "url": "packages/0x000000DA-1.0.0.vbf",
+          "size": 5920161,
+          "sha256": "164099836e6d695b333d7e9f40f8ecc1ffbb89f42c847318e3070c9abb57c374",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.4.4-tw73",
           "versionCode": 119,
@@ -123,16 +133,6 @@
           "url": "packages/0x000000DA-3.4.4-tw58.vbf",
           "size": 2646391,
           "sha256": "36a635074617ee4f21774c18aba26e54463cd298fbec169c25ee86be7bac4939",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.4.4-tw57",
-          "versionCode": 103,
-          "url": "packages/0x000000DA-3.4.4-tw57.vbf",
-          "size": 2646110,
-          "sha256": "9b10b028545b3635e3ed40de63d1ec1a629d1d4c9d951469b17b1588e4a0ef6f",
           "ihu": [
             "3.2"
           ]
